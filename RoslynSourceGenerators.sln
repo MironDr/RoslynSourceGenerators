@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoslynSourceGenerators", "RoslynSourceGenerators\RoslynSourceGenerators\RoslynSourceGenerators.csproj", "{1D3E9C0C-4DD2-439B-8821-54A6044C6D09}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoslynSourceGenerators.Sample", "RoslynSourceGenerators\RoslynSourceGenerators.Sample\RoslynSourceGenerators.Sample.csproj", "{9E34316C-D944-46C7-8281-0AD01E4ECFBA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1D3E9C0C-4DD2-439B-8821-54A6044C6D09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D3E9C0C-4DD2-439B-8821-54A6044C6D09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D3E9C0C-4DD2-439B-8821-54A6044C6D09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D3E9C0C-4DD2-439B-8821-54A6044C6D09}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9E34316C-D944-46C7-8281-0AD01E4ECFBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E34316C-D944-46C7-8281-0AD01E4ECFBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E34316C-D944-46C7-8281-0AD01E4ECFBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E34316C-D944-46C7-8281-0AD01E4ECFBA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
